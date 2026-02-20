@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js" integrity="sha256-OaVG6prZf4v69dPg6PhVattBXkcOWQB62pdZ3ORyrao=" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.1.0/js/all.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.1.0/css/fontawesome.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <title>TeomaRepair Hub</title>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+             <h1><i class="fa-solid fa-wrench"></i>Teomar Repair<i class="fa-solid fa-wrench"></i></h1>
+        </div>
+       <div class="menu">
+            <div class="dropdown">
+                <button class="dropbtn">Menu</button>
+                <div class="dropdown-content">
+                    <a href="personal.html"><i class="fa-solid fa-outdent"></i>Back</a>
+                    <a href="index.html"><i class="fa-solid fa-outdent"></i>Log out</a>
+                </div>
+            </div>
+       </div>
+       <div class="content">
+        <h2>Enter Student Info (Max 5)</h2>
+    <div class="form-container">
+        <input type="text" id="name" placeholder="Full Name">
+        <input type="date" id="birthday">
+        <input type="text" id="birthplace" placeholder="Birthplace">
+        <input type="number" id="age" placeholder="Age">
+        <input type="text" id="gradeSection" placeholder="Grade & Section">
+        <button onclick="addPerson()">Push to Array</button>
+    </div>
+
+    <h3>Registered Students</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Birthday</th>
+                <th>Birthplace</th>
+                <th>Age</th>
+                <th>Grade & Section</th>
+            </tr>
+        </thead>
+        <tbody id="displayTable"></tbody>
+    </table>
+       </div>
+       <div class="footer">
+         <div class="footer-links">
+                <a href="https://facebook.com" target="_blank"><i class="fa-brands fa-facebook"></i>Facebook</a>
+            </div>
+
+            <div class="copyright">
+                &copy; 2026 Service Repair Center
+            </div>
+
+            <div class="footer-links">
+                <a href="https://instagram.com" target="_blank"><i class="fa-brands fa-instagram"></i>Instagram</a>
+            </div>
+       </div>
+    </div>
+</body>
+</html>
+<script src="js/script.js"></script>
